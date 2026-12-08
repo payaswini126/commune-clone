@@ -8,7 +8,7 @@
 Commune is a community platform where founders, builders and indie makers post updates, gather feedback, give their projects a page with a timeline, launch on a merit-based Launchpad, get matched with collaborators and earn XP/Gold/Diamonds for contributing. Makerhood re-creates that core loop end to end with my own design.
 
 ## Live demo
-**https://commune-clone.vercel.app** (to be imported on Vercel; see *Deploy* below).
+**https://commune-clone.vercel.app**
 
 ## Features
 - **Playful landing page**: an interactive "builder constellation" hero (canvas). Move the cursor to gather makers and light up links, drag a bubble to fling it, scroll to send them up. Includes mono HUD telemetry (coordinates, link count, lift %), a "Scroll to continue" cue, floating stickers, marquee strips, a bento grid with clip-path wipes, count-up stats and an Earn/Spend segmented toggle using View Transitions.
