@@ -133,11 +133,13 @@ export default function Landing() {
           <button role="tab" aria-selected={tab === 'earn'} onClick={() => withTransition(() => setTab('earn'))}>Earn</button>
           <button role="tab" aria-selected={tab === 'spend'} onClick={() => withTransition(() => setTab('spend'))}>Spend</button>
         </div>
-        <ul className="reward-list" role="tabpanel">
-          {(tab === 'earn' ? EARN : SPEND).map(([e, t, v]) => (
-            <li key={t}><span className="rl-emoji" aria-hidden="true">{e}</span><span>{t}</span><b className="mono">{v}</b></li>
-          ))}
-        </ul>
+        <div role="tabpanel" aria-label={tab === 'earn' ? 'Ways to earn' : 'Ways to spend'} style={{ display: 'contents' }}>
+          <ul className="reward-list">
+            {(tab === 'earn' ? EARN : SPEND).map(([e, t, v]) => (
+              <li key={t}><span className="rl-emoji" aria-hidden="true">{e}</span><span>{t}</span><b className="mono">{v}</b></li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section className="final" aria-labelledby="final-title">
